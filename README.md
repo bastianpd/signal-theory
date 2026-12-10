@@ -3,7 +3,7 @@
 An open platform that follows information from the physical world to machine action:
 
 <p align="center">
-  <a href="[https://bastianpd.github.io/spectra-clustering/](https://bastianpd.github.io/signal-theory/)">
+  <a href="https://bastianpd.github.io/signal-theory/">
     <img src="https://img.shields.io/badge/Launch%20Simulator-Visit%20Signal-Theory -1769AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Signal theory">
   </a>
 </p>
