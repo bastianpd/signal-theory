@@ -2,6 +2,13 @@
 
 An open platform that follows information from the physical world to machine action:
 
+<p align="center">
+  <a href="[https://bastianpd.github.io/spectra-clustering/](https://bastianpd.github.io/signal-theory/)">
+    <img src="https://img.shields.io/badge/Launch%20Simulator-Visit%20Signal-Theory -1769AA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Signal theory">
+  </a>
+</p>
+
+
 **Real-world source → transduction and conditioning → sampling and quantization → binary / ASCII / numbers → processing, alerts and automation.**
 
 Phase 1 contains four interactive simulators, the ESP32 hardware design and firmware, and a Google Apps Script email webhook. **Phase 2** adds a fifth studio, **Vision CNN**: in-browser CNN inference, feature maps, Grad-CAM and alerts, with a PyTorch pipeline in `ml-pipelines/vision-cnn-transfer/`. **Phase 3** adds a sixth studio, **Transformers & NLP**: tokenization, embeddings, attention and a semantic automation router, with a Python pipeline in `ml-pipelines/nlp-transformers/`.
